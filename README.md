@@ -1,6 +1,6 @@
 
   <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C506%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C510%20hrs%2034%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-19.37%20million%20lines%20of%20code-blue?style=flat)
 
@@ -8,18 +8,18 @@
 
 ```text
 💬 Programming Languages: 
-Other                    9 hrs 20 mins       █████████████░░░░░░░░░░░░   50.14 % 
-Swift                    4 hrs 17 mins       ██████░░░░░░░░░░░░░░░░░░░   23.05 % 
-Fork                     4 hrs 17 mins       ██████░░░░░░░░░░░░░░░░░░░   23.01 % 
-Image (svg)              32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.87 % 
-Astro                    6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+Fork                     8 hrs 6 mins        ███████████░░░░░░░░░░░░░░   45.14 % 
+Other                    6 hrs 5 mins        ████████░░░░░░░░░░░░░░░░░   33.92 % 
+Swift                    3 hrs 12 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.88 % 
+Image (svg)              32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.98 % 
+JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 💻 Operating System: 
-Mac                      18 hrs 37 mins      █████████████████████████   100.00 % 
+Mac                      17 hrs 56 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 29/12/2026 02:07:03 UTC
+ Last Updated on 29/12/2026 23:56:34 UTC
 <!--END_SECTION:waka-->
 
 
